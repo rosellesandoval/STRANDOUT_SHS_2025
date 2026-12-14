@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StrandOut</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/test style.css">
+</head>
+<body>
+   <div class="before">
+        <nav class="navbar">
+            <div class="navbar__container">
+                <a href="/html/index.html" id="navbar__logo">
+                <!-- <img src="/StrandOut/images/SO__Icon.png" alt="Custom Icon" class="icon"> -->
+                    StrandOut</a>
+                    <button  id="restart" onclick="startNewTest()">Restart test</button>
+            <div class="navbar__toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                <ul class="navbar__menu">
+                    <li class="navbar__item">
+                        <a href="/html/index.html" class="navbar__links">Home</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="/html/strands.html" class="navbar__links">SHS Strands</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="/" class="navbar__links">About</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="/" class="navbar__links">Resources</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>  
+        <div id="progress">
+            <span id="progress-value"> &#x1F815; </span>
+        </div>
+        <script src="/java/app.js"></script> 
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <div class="title">
+            <h1>Strand Decision Helper</h1>
+        </div>
+        <br>
+        <div class="pic">
+                <!-- <img src="/images/strandout/random_1-removebg-preview.png" class="girl"> -->
+        </div>
+    </div>  
+        <div class="zigzag-section"></div>
+    <br>
+    <br>
+    <div class="question-container">
+        <p>blablabla4</p>
+        <div class="options">
+            <span class="label_1"><b>Agree</b></span>
+            <div class="radio-group">
+                <input type="radio" id="option1" name="question1" value="ABM-5, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Agree-large">
+                <input type="radio" id="option2" name="question1" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Agree-medium">
+                <input type="radio" id="option3" name="question1" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="radio-small">
+                <input type="radio" id="option4" name="question1" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Dis-medium">
+                <input type="radio" id="option5" name="question1" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Dis-large">
+            </div>
+            <span class="label_2"><b>Disagree</b></span>
+        </div>
+        <br>
+        <hr>
+        <br>
+    <div class="question-container">
+        <p>have you tried this one?</p>
+        <div class="options">
+            <span class="label_1"><b>Agree</b></span>
+            <div class="radio-group">
+                <input type="radio" id="option6" name="question2" value="ABM-5, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Agree-large">
+                <input type="radio" id="option7" name="question2" value="ABM-0, HUMSS-0, STEM-0, GAS-5, HE-0, ICT-0"  class="Agree-medium">
+                <input type="radio" id="option8" name="question2" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="radio-small">
+                <input type="radio" id="option9" name="question2" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-medium">
+                <input type="radio" id="option10" name="question2" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Dis-large">
+            </div>
+            <span class="label_2"><b>Disagree</b></span>
+        </div>
+        <br>
+        <hr>
+        <br>
+    <div class="question-container">
+        <p>Do you enjoy working with numbers and managing finances?
+        </p>
+        <div class="options">
+            <span class="label_1"><b>Agree</b></span>
+            <div class="radio-group">
+                <input type="radio" id="option11" name="question3" value="ABM-5, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Agree-large">
+                <input type="radio" id="option12" name="question3" value="ABM-0, HUMSS-0, STEM-2, GAS-0, HE-0, ICT-0"  class="Agree-medium">
+                <input type="radio" id="option13" name="question3" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="radio-small">
+                <input type="radio" id="option14" name="question3" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Dis-medium">
+                <input type="radio" id="option15" name="question3" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Dis-large">
+            </div>
+            <span class="label_2"><b>Disagree</b></span>
+        </div>
+        <br>
+        <hr>
+        <br>
+    <div class="question-container">
+        <p>I enjoy reading about history, literature, and social issues.</p>
+        <div class="options">
+            <span class="label_1"><b>Agree</b></span>
+            <div class="radio-group">
+                <input type="radio" id="option16" name="question4" value="ABM-5, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Agree-large">
+                <input type="radio" id="option17" name="question4" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Agree-medium">
+                <input type="radio" id="option18" name="question4" value="ABM-0, HUMSS-4, STEM-0, GAS-0, HE-0, ICT-0"  class="radio-small">
+                <input type="radio" id="option19" name="question4" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0"  class="Dis-medium">
+                <input type="radio" id="option20" name="question4" value="ABM-0, HUMSS-0, STEM-5, GAS-0, HE-0, ICT-0"  class="Dis-large">
+            </div>
+            <span class="label_2"><b>Disagree</b></span>
+        </div>
+        <br>
+        <hr>
+        <br>
+    <div class="question-container">
+        <p>Seeing other people cry can easily make...</p>
+        <div class="options">
+            <span class="label_1"><b>Agree</b></span>
+            <div class="radio-group">
+                <input type="radio" id="option21" name="question5" value="ABM-5, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-large">
+                <input type="radio" id="option22" name="question5" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-medium">
+                <input type="radio" id="option23" name="question5" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="radio-small">
+                <input type="radio" id="option24" name="question5" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-medium">
+                <input type="radio" id="option25" name="question5" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-large">
+            </div>
+            <span class="label_2"><b>Disagree</b></span>
+        </div>
+        <br>
+        <hr>
+        <br>
+    <div class="question-container">
+        <p>Seeing other people cry can easily make...</p>
+        <div class="options">
+            <span class="label_1"><b>Agree</b></span>
+            <div class="radio-group">
+                <input type="radio" id="option26" name="question6" value="ABM-5, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-large">
+                <input type="radio" id="option27" name="question6" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-medium">
+                <input type="radio" id="option28" name="question6" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="radio-small">
+                <input type="radio" id="option29" name="question6" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-medium">
+                <input type="radio" id="option30" name="question6" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-large">
+            </div>
+            <span class="label_2"><b>Disagree</b></span>
+        </div>
+        <br>
+        <hr>
+        <br>
+    <div class="question-container">
+        <p>Seeing other people cry can easily make...</p>
+        <div class="options">
+            <span class="label_1"><b>Agree</b></span>
+            <div class="radio-group">
+                <input type="radio" id="option31" name="question7" value="ABM-5, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-large">
+                <input type="radio" id="option32" name="question7" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-medium">
+                <input type="radio" id="option33" name="question7" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="radio-small">
+                <input type="radio" id="option34" name="question7" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-medium">
+                <input type="radio" id="option35" name="question7" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-large">
+            </div>
+            <span class="label_2"><b>Disagree</b></span>
+        </div>
+        <br>
+        <hr>
+        <br>
+    <div class="question-container">
+        <p>Seeing other people cry can easily make...</p>
+        <div class="options">
+            <span class="label_1"><b>Agree</b></span>
+            <div class="radio-group">
+                <input type="radio" id="option36" name="question8" value="ABM-5, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-large">
+                <input type="radio" id="option37" name="question8" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-medium">
+                <input type="radio" id="option38" name="question8" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="radio-small">
+                <input type="radio" id="option39" name="question8" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-medium">
+                <input type="radio" id="option40" name="question8" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-large">
+            </div>
+            <span class="label_2"><b>Disagree</b></span>
+        </div>
+        <br>
+        <hr>
+        <br>
+    <div class="question-container">
+        <p>Seeing other people cry can easily make...</p>
+        <div class="options">
+            <span class="label_1"><b>Agree</b></span>
+            <div class="radio-group">
+                <input type="radio" id="option41" name="question9" value="ABM-5, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-large">
+                <input type="radio" id="option42" name="question9" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-medium">
+                <input type="radio" id="option43" name="question9" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="radio-small">
+                <input type="radio" id="option44" name="question9" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-medium">
+                <input type="radio" id="option45" name="question9" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-large">
+            </div>
+            <span class="label_2"><b>Disagree</b></span>
+        </div>
+        <br>
+        <hr>
+        <br>
+    <div class="question-container">
+        <p>Seeing other people cry can easily make...</p>
+        <div class="options">
+            <span class="label_1"><b>Agree</b></span>
+            <div class="radio-group">
+                <input type="radio" id="option46" name="question10" value="ABM-5, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-large">
+                <input type="radio" id="option47" name="question10" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Agree-medium">
+                <input type="radio" id="option48" name="question10" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="radio-small">
+                <input type="radio" id="option49" name="question10" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-medium">
+                <input type="radio" id="option50" name="question10" value="ABM-0, HUMSS-0, STEM-0, GAS-0, HE-0, ICT-0" class="Dis-large">
+            </div>
+            <span class="label_2"><b>Disagree</b></span>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <!-- <button id="try" class="main__btn"style="border: none;"><a href="/html/page2.html"> NEXT </a></button> -->
+        <button id="try" class="main__btn"style="border: none;">NEXT</button>
+        <!-- <button id="try" class="main__btn"style="border: none;"><a href="#"> NEXT </a></button> -->
+    </div>
+   
+    
+    <script src="/java/function.js" defer></script>
+</body>
+</html>
